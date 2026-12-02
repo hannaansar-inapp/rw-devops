@@ -1,0 +1,6 @@
+# IRIS run state, local to each machine
+.iris/
+.ralph/
+# OpenSpec tooling IRIS copies in, regenerated when the project is opened
+.opencode/commands/opsx-*.md
+.opencode/skills/openspec-*/
